@@ -56,6 +56,7 @@ REST_FRAMEWORK = {
         'rest_framework_simplejwt.authentication.JWTAuthentication',
     )
 }
+AUTH_USER_MODEL = 'accounts.CustomUser'
 
 ROOT_URLCONF = 'tasks_manager.urls'
 
